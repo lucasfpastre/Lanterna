@@ -5,14 +5,14 @@ plugins {
 
 android {
     namespace = "br.com.lfpdev.lanterna"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "br.com.lfpdev.lanterna"
         minSdk = 28
-        targetSdk = 35
-        versionCode = 2
-        versionName = "1.1"
+        targetSdk = 37
+        versionCode = 5
+        versionName = "1.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -27,14 +27,17 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
-    }
-    kotlinOptions {
-        jvmTarget = "1.8"
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures {
         viewBinding = true
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 

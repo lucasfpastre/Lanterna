@@ -2,4 +2,19 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_screen">#FF000000</color>
+    <color name="bg_card_off">#FF1C1C1E</color>
+    <color name="stroke_card_off">#FF6E6E73</color>
+    <color name="bg_card_on">#FFFFC107</color>
+    <color name="stroke_card_on">#FFFFE082</color>
+
+    <color name="text_on_dark">#FFFFFFFF</color>
+    <color name="text_muted">#FFC7C7CC</color>
+    <color name="text_on_amber">#FF121212</color>
+    <color name="status_on">#FFFFD54F</color>
+    <color name="bg_options">#FF141416</color>
+    <color name="divider_subtle">#FF2C2C2E</color>
+    <color name="switch_track_off">#FF3A3A3C</color>
+    <color name="switch_track_on">#FFFFC107</color>
 </resources>

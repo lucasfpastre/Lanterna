@@ -2,4 +2,20 @@
     <string name="app_name">Lanterna</string>
     <string name="text_flashlight">Lanterna</string>
     <string name="text_source_code">Código Fonte</string>
+
+    <string name="status_off">LANTERNA DESLIGADA</string>
+    <string name="status_on">LANTERNA LIGADA</string>
+    <string name="status_no_flash">Este aparelho não possui flash</string>
+
+    <string name="action_turn_on">LIGAR\nLANTERNA</string>
+    <string name="action_turn_off">DESLIGAR\nLANTERNA</string>
+    <string name="cd_turn_on">Ligar lanterna</string>
+    <string name="cd_turn_off">Desligar lanterna</string>
+
+    <string name="option_auto_on">Ligar ao abrir o app</string>
+    <string name="option_auto_off">Desligar após 10 min</string>
+    <string name="hint_auto_off_active">Desliga automaticamente em 10 minutos</string>
+
+    <string name="widget_turn_on">LIGAR</string>
+    <string name="widget_turn_off">DESLIGAR</string>
 </resources>
